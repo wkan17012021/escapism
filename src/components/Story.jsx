@@ -67,7 +67,7 @@ const FloatingImage = () => {
                   onMouseLeave={handleMouseLeave}
                   onMouseUp={handleMouseLeave}
                   onMouseEnter={handleMouseLeave}
-                  src="/img/b2b-market-conf.jpg"
+                  src={`${import.meta.env.BASE_URL}img/b2b-market-conf.jpg`}
                   alt="swap-meet style of travel B2B marketing conference"
                   className="object-contain"
                   draggable="false"

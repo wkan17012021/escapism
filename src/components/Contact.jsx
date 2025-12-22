@@ -13,18 +13,18 @@ const Contact = () => {
       <div className="relative rounded-lg bg-black py-24 text-blue-50 sm:overflow-hidden">
         <div className="absolute -left-20 top-0 hidden h-full w-72 overflow-hidden lg:block lg:left-20 lg:w-96">
           <ImageClipBox
-            src="/img/what-we-do-conf-event-1.jpg"
+            src={`${import.meta.env.BASE_URL}img/what-we-do-conf-event-1.jpg`}
             clipClass="contact-clip-path-1"
           />
           <ImageClipBox
-            src="/img/what-we-do-conf-event-2.jpg"
+            src={`${import.meta.env.BASE_URL}img/what-we-do-conf-event-2.jpg`}
             clipClass="contact-clip-path-2 lg:translate-y-4 translate-y-60"
           />
         </div>
 
         <div className="hidden absolute -top-40  w-60 sm:top-1/2 md:left-auto md:right-10 lg:block lg:top-0 lg:w-80">
           <ImageClipBox
-            src="/img/what-we-do-conf-event-3.jpg"
+            src={`${import.meta.env.BASE_URL}img/what-we-do-conf-event-3.jpg`}
             clipClass="contact-clip-path-3 md:scale-125"
           />
         </div>

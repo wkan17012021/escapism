@@ -11,16 +11,6 @@
     </p>
 </div>
 
-## 📋 <a name="table">Table of Contents</a>
-
-1. 🤖 [Introduction](#introduction)
-2. ⚙️ [Tech Stack](#tech-stack)
-3. 🔋 [Features](#features)
-4. 🤸 [Quick Start](#quick-start)
-5. 🕸️ [Snippets (Code to Copy)](#snippets)
-6. 🔗 [Assets](#links)
-7. 🚀 [More](#more)
-
 ## ⚠️ Disclaimer
 
 All design credits go to **[This is Beyond](https://thisisbeyond.com/)** and **[Hurtigruten](https://www.hurtigruten.com/)**. This project is created purely for **educational purposes** and is not intended for commercial use.
@@ -62,12 +52,7 @@ Make sure you have the following installed on your machine:
 - [Node.js](https://nodejs.org/en)
 - [npm](https://www.npmjs.com/) (Node Package Manager)
 
-**Clone the Repository**
-
-```bash
-git clone https://github.com/williamkan17012021/escapism.git
-cd escapism
-```
+**Clone the Repository and cd into the root project folder**
 
 **Installation**
 
